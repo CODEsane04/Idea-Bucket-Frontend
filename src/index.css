@@ -1,0 +1,319 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto';
+  background-color: #000;
+  color: #fff;
+}
+
+/* App layout */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Home icon styling */
+.home-icon {
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.home-icon:hover {
+  opacity: 0.7;
+}
+
+.logo {
+  margin: 0;
+}
+
+/* Home */
+.home-page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Title */
+.home-page h1 {
+  font-size: 50px;
+}
+
+.des {
+  margin-top: 10px;
+  color: #aaa;
+}
+
+/* Buttons */
+.btns {
+  display: flex;
+  gap: 60px;
+  margin-top: 50px;
+}
+
+.btn1, .btn2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+button {
+  background-color: #fff;
+  border: none;
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background-color: #bab8b8;
+}
+
+/* Page wrapper */
+.ideas-page {
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Grid container */
+.ideas-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 per row */
+  gap: 20px;
+  width: 100%;
+  max-width: 1100px;
+}
+
+/* Card */
+.idea-card {
+  background: #111;
+  border: 1px solid #2a2a2a;
+  border-radius: 14px;
+  padding: 18px;
+  transition: 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Hover effect */
+.idea-card:hover {
+  transform: translateY(-3px);
+  border-color: #444;
+}
+
+/* Top section */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Title */
+.card-header h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+/* Delete icon */
+.delete-icon {
+  cursor: pointer;
+  font-size: 16px;
+  color: #aaa;
+  transition: 0.2s;
+}
+
+.delete-icon:hover {
+  color: red;
+}
+
+/* Overview */
+.overview {
+  margin-top: 10px;
+  color: #bbb;
+  font-size: 14px;
+  line-height: 1.5;
+  flex-grow: 1;
+}
+
+/* Button */
+.read-more {
+  margin-top: 15px;
+  padding: 8px 12px;
+  background: #fff;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.read-more:hover {
+  background: #ddd;
+}
+
+/* Loading / empty text */
+.status-text {
+  color: #888;
+  font-size: 16px;
+}
+
+/* Page center */
+.add-idea-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form container */
+.idea-form {
+  width: 500px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Heading */
+.idea-form h1 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+.idea-form input,
+.idea-form textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  background: #111;
+  color: white;
+  font-size: 15px;
+}
+
+/* Bigger textarea */
+.idea-form textarea {
+  min-height: 180px;
+  resize: none;
+}
+
+/* Button (center + rectangular) */
+.idea-form button {
+  margin-top: 15px;
+
+  /* make it small */
+  width: 90px;
+  height: 45px;
+  padding: 2px 2px;
+
+  /* center it */
+  align-self: center;
+
+  border-radius: 8px;
+  border: none;
+  background: white;
+  color: black;
+  font-size: 14px;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.idea-form button:hover {
+  background: #ddd;
+}
+
+.idea-details-page {
+  display: flex;
+  height: 100vh;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* LEFT (30%) */
+.left-panel {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* RIGHT (70%) */
+.right-panel {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Boxes */
+.title-box,
+.idea-box {
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.idea-box {
+  color: #bbb;
+  line-height: 1.5;
+}
+
+/* Steps */
+.steps-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  overflow-y: auto;
+}
+
+.step-card {
+  background: #111;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 15px;
+  transition: 0.2s;
+}
+
+.step-card:hover {
+  border-color: #555;
+  transform: translateY(-2px);
+}
+
+.step-card h4 {
+  margin: 0 0 5px 0;
+}
+
+.step-card p {
+  margin: 0;
+  color: #bbb;
+}
+
+/* Status text */
+.status-text {
+  color: #888;
+  text-align: center;
+  margin-top: 50px;
+}
